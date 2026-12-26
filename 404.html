@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Page not found</title>
+  <meta name="robots" content="noindex">
+  <script>
+    // Deep links of the former project sites keep their path on the new domains.
+    (function () {
+      var targets = {
+        'refract-bugs': 'https://bugs.getrefract.app/',
+        'refract-roadmap': 'https://roadmap.getrefract.app/'
+      };
+      var match = location.pathname.match(/^\/(refract-bugs|refract-roadmap)(?:\/(.*))?$/);
+      if (match) location.replace(targets[match[1]] + (match[2] || '') + location.search + location.hash);
+    })();
+  </script>
+</head>
+<body>
+  <p>Page not found. The Refract sites are at
+    <a href="https://bugs.getrefract.app/">bugs.getrefract.app</a> and
+    <a href="https://roadmap.getrefract.app/">roadmap.getrefract.app</a>.</p>
+</body>
+</html>
